@@ -1,0 +1,1 @@
+A Web based platform to view stock prices
